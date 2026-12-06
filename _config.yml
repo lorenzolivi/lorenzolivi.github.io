@@ -1,0 +1,5 @@
+title: Lorenzo Livi | Research Notes
+description: Notes on machine learning and nonlinear dynamical systems.
+theme: minima
+plugins:
+  - jekyll-feed
