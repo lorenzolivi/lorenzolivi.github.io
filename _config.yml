@@ -1,7 +1,12 @@
+title: Lorenzo Livi
+description: Notes on machine learning and nonlinear dynamical systems
+author:
+  name: Lorenzo Livi
+
 remote_theme: "jekyll/minima@1e8a445"
 
 minima:
-  skin: dark
+  skin: classic
 
 plugins:
   - jekyll-remote-theme

@@ -1,0 +1,7 @@
+{%- comment -%}
+  Maths: pages with `math: true` in their front matter load MathJax.
+  kramdown turns $$...$$ into \( \) and \[ \], which MathJax renders.
+{%- endcomment -%}
+{%- if page.math -%}
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+{%- endif -%}

@@ -1,0 +1,53 @@
+// Extra styles for posts with figures, maths and interactive elements.
+
+// Figures sit on their own line with some room around them.
+.post-content img {
+  display: block;
+  margin: 1.5rem auto 0.5rem;
+}
+
+// Captions: put {: .caption} on the line right after a caption paragraph.
+.post-content .caption {
+  font-size: 0.9rem;
+  color: #57606a;
+  margin-bottom: 2rem;
+}
+
+// Blockquotes (used for the short summary at the top of a post): plain text, not italic.
+.post-content blockquote {
+  font-style: normal;
+  font-size: 1rem;
+  color: inherit;
+}
+
+// Fold-out boxes for the maths.
+.post-content details {
+  background: #f6f8fa;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.post-content details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.post-content details[open] summary {
+  margin-bottom: 0.75rem;
+}
+
+// Long equations scroll sideways on small screens instead of overflowing.
+.post-content mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+// Embedded interactive figures.
+.post-content iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  margin: 1.5rem 0 0.5rem;
+}
